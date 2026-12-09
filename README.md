@@ -47,7 +47,7 @@ Revenue = item price only (excluding freight), delivered orders only.
 ### 2. Late deliveries are concentrated in a few states
 Among states with at least 100 delivered orders, Alagoas has the highest late rate
 (23.9%, average delivery 24.5 days), followed by Maranhão (19.7%), Piauí (16.0%),
-Ceará (15.3%), and Sergipe (15.2%). The best-performing state is Alagose at 23.9%.
+Ceará (15.3%), and Sergipe (15.2%). The best-performing state is RO at 2.9%.
 Late. means delivered after the estimated date shown to the customer.
 
 ![Late delivery rate by state](docs/late_pct_by_state.png)
