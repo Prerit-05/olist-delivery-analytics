@@ -1,3 +1,4 @@
+-- Query 1
 WITH monthly AS (
     SELECT DATE_TRUNC('month', purchase_date)::date AS month,
            SUM(price) AS revenue
@@ -20,7 +21,8 @@ ORDER BY month
 -- a noisy upward trend. Revenue counts item price only (no freight), on
 -- delivered orders only.
 
-WITH delivered AS (
+-- Query 2
+    WITH delivered AS (
     SELECT order_id, customer_id,
            MAX(is_late)       AS is_late,
            MAX(delivery_days) AS delivery_days
@@ -43,6 +45,7 @@ ORDER BY late_pct DESC;
 -- because small samples give unreliable rates. "Late" = delivered after the
 -- estimated delivery date.
 
+-- Query 3
 WITH delivered AS (
     SELECT order_id,
            MAX(days_late)    AS days_late,
@@ -70,6 +73,7 @@ ORDER BY 1;
 -- buckets use date-level days_late, so same-day timestamp lateness falls in
 -- "on time".
 
+-- Query 4
 WITH cat_rev AS (
     SELECT d.year, p.category, SUM(f.price) AS revenue
     FROM mart.fct_order_items f
@@ -91,6 +95,7 @@ ORDER BY year, rnk;
 -- watches_gifts stayed #2 in both years. NOTE: 2018 covers Jan-Aug only.
 -- Revenue = item price, delivered orders only.
 
+-- Query 5
 WITH orders AS (
     SELECT f.order_id, c.customer_unique_id,
            MIN(f.purchase_date) AS purchase_date,
