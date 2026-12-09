@@ -42,7 +42,7 @@ Monthly revenue from delivered orders grew from about 112k in January 2017 to ab
 Friday effect), and then held between roughly 830k and 980k through 2018.
 Revenue = item price only (excluding freight), delivered orders only.
 
-![Monthly revenue](docs/revenue_trend.png)
+![Monthly revenue](docs/revenu_trend.png)
 
 ### 2. Late deliveries are concentrated in a few states
 Among states with at least 100 delivered orders, Alagoas has the highest late rate
