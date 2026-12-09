@@ -86,7 +86,7 @@ years (2018 covers January to August only).
 
 A B-tree index on `purchase_date` changed the plan for a one-month revenue query
 from a sequential scan to a bitmap index scan, and cut query time from about
-32.7 ms to about 7.3 ms (median of 3 runs, `EXPLAIN (ANALYZE, BUFFERS)`, warm
+31 ms to about 6 ms (median of 3 runs, `EXPLAIN (ANALYZE, BUFFERS)`, warm
 cache). Details in [`docs/performance.md`](docs/performance.md).
 
 ## Data cleaning decisions
