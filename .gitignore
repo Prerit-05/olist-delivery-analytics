@@ -1,0 +1,6 @@
+.env
+data/*.csv
+__pycache__/
+.venv/
+*.pyc
+Thumbs.db
